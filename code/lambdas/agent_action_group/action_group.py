@@ -48,7 +48,7 @@ def lambda_handler(event, context):
             
             try:
                 response = bedrock_runtime.invoke_model(
-                    modelId="global.anthropic.claude-sonnet-5",
+                    modelId="global.anthropic.claude-sonnet-5-5",
                     body=json.dumps(request_body)
                 )
 
